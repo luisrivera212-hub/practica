@@ -1,0 +1,36 @@
+body {
+  margin:0;
+  padding:0;
+}
+
+
+
+
+nav {
+  background-color:black;
+  height:50px;
+  display: flex;
+  justify-content: space-between;
+}
+nav a {
+  color:pink;
+  text-decoration:none;
+  margin: auto;
+}
+
+
+
+
+
+nav a:link {
+  color:yellow;
+}
+nav a:visited {
+  color:purple;
+}
+nav a:hover {
+  color:orange;
+}
+.galeria{
+  width:200px;
+}
